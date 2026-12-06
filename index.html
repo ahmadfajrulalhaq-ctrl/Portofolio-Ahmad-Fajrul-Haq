@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Ahmad Fajrul Haq — Finance, Accounting & Administration." />
+  <title>Ahmad Fajrul Haq | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--navy:#142b49;--navy-deep:#0d2038;--blue:#2e6288;--teal:#5e9d9a;--ink:#20334b;--muted:#718096;--line:#dce5ed;--pale:#edf3f7;--paper:#fff;--soft:#f7f9fb;--shadow:0 18px 45px rgba(20,43,73,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;color:var(--ink);background:var(--paper);font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.8}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 64px));margin:auto}.site-header{height:72px;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-size:22px;font-weight:800;letter-spacing:-.7px;color:var(--navy)}.brand span,.hero h1 span{color:var(--teal)}.nav-links{display:flex;gap:34px;align-items:center}.nav-links a{font-size:15px;color:#64748b;transition:.2s}.nav-links a:hover{color:var(--teal)}.menu-toggle{display:none;border:0;background:none;padding:8px}.menu-toggle span{display:block;width:22px;height:2px;background:var(--navy);margin:5px}
+.hero{background:linear-gradient(115deg,#f2f6f9 0%,#eaf1f6 100%);position:relative;overflow:hidden}.hero-grid{min-height:500px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding-top:45px;padding-bottom:60px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--teal);font-weight:700;margin:0 0 13px}.hero h1{font:800 clamp(42px,5vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.8px;color:var(--navy);margin:0 0 18px}.hero-lead{font-size:16px;color:var(--blue);font-weight:600;margin:0 0 8px}.hero-description{max-width:520px;color:#718096;font-size:14px;margin:0}.hero-actions{display:flex;gap:12px;margin-top:28px}.button{display:inline-flex;align-items:center;gap:12px;padding:12px 19px;border-radius:6px;font-size:12px;font-weight:700;transition:transform .2s,box-shadow .2s}.button:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.button-primary{background:var(--navy);color:#fff}.button-outline{border:1px solid var(--navy);color:var(--navy);background:transparent}.hero-visual{height:360px;display:grid;place-items:center;position:relative}.portrait-ring{width:min(330px,82vw);aspect-ratio:540/552;height:auto;border-radius:0;overflow:visible;border:0;background:transparent;box-shadow:none;position:relative;z-index:2}.portrait-ring img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;image-rendering:auto;filter:contrast(1.015)}.orbit{position:absolute;border:1px solid rgba(94,157,154,.25);border-radius:50%}.orbit-one{width:340px;height:340px}.orbit-two{width:405px;height:405px;border-style:dashed;opacity:.6}.floating-note{position:absolute;z-index:3;right:2%;bottom:24px;background:#fff;border:1px solid var(--line);padding:10px 15px;border-radius:30px;font-size:11px;color:var(--navy);box-shadow:var(--shadow)}.note-dot{display:inline-block;width:7px;height:7px;background:#5eaa8a;border-radius:50%;margin-right:8px}.hero-bottom-line{height:4px;background:linear-gradient(90deg,var(--navy),var(--teal),transparent)}
+.section{padding:88px 0}.section-heading{text-align:center;max-width:570px;margin:0 auto 42px}.section-heading h2{font:800 30px/1.25 Manrope,sans-serif;letter-spacing:-.8px;color:var(--navy);margin:0 0 10px}.section-heading>p:last-child{color:var(--muted);font-size:13px;margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}.about-copy p{font-size:13px;color:#68788b;line-height:2.15;margin:0 0 15px}.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fact-card{min-height:105px;border:1px solid var(--line);border-radius:9px;padding:18px;display:flex;gap:13px;align-items:flex-start;transition:.2s}.fact-card:hover,.project-card:hover,.skill-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.fact-icon{width:28px;height:28px;display:grid;place-items:center;background:var(--pale);color:var(--teal);font-size:10px;font-weight:800;border-radius:6px;flex-shrink:0}.fact-card h3{font:700 11px Manrope,sans-serif;color:var(--navy);text-transform:uppercase;letter-spacing:.7px;margin:2px 0 8px}.fact-card p{font-size:11px;color:var(--muted);margin:0}
+.portfolio-section{background:var(--soft)}.project-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}.project-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:25px;min-height:260px;transition:.25s}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.project-number{background:var(--pale);color:var(--blue);border-radius:6px;padding:5px 9px;font-size:11px;font-weight:800}.project-type{font-size:10px;color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.8px}.project-date{font-size:10px;color:var(--teal);font-weight:700;letter-spacing:.8px;margin:0 0 8px}.project-card h3{font:700 18px Manrope,sans-serif;color:var(--navy);margin:0 0 12px}.project-card>p:not(.project-date){font-size:12px;color:var(--muted);line-height:1.9;margin:0}.tag-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}.tag-list span{font-size:10px;padding:5px 9px;border-radius:20px;background:#f0f5f7;color:var(--blue);font-weight:600}
+.skills-section{background:#fff}.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill-card{border:1px solid var(--line);border-radius:10px;padding:23px 20px;transition:.25s}.skill-symbol{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:#eaf2f4;color:var(--teal);font-size:21px;margin-bottom:17px}.skill-card h3{font:700 16px Manrope,sans-serif;color:var(--navy);margin:0 0 8px}.skill-card p{font-size:12px;line-height:1.85;color:var(--muted);margin:0}
+.contact-section{background:var(--navy);color:#fff;padding:75px 0;position:relative;overflow:hidden}.contact-section:after{content:'';position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}.contact-wrap{display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:center;position:relative;z-index:1}.eyebrow-light{color:#8fc3bd}.contact-wrap h2{font:800 34px/1.25 Manrope,sans-serif;letter-spacing:-1px;margin:0 0 15px}.contact-intro{color:#b8c7d6;font-size:13px}.contact-links{display:grid;gap:12px}.contact-link{display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid rgba(255,255,255,.17);border-radius:8px;transition:.2s}.contact-link:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4)}.contact-icon{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:800}.contact-link span:nth-child(2){display:grid;flex:1}.contact-link small{font-size:10px;color:#9fb4c8}.contact-link strong{font-size:12px;color:#fff}.contact-link>b{font-size:17px;color:#8fc3bd}.footer{background:var(--navy-deep);color:#a9b8c8;padding:20px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px}.footer .brand{color:#fff}.footer p,.back-top{font-size:11px;margin:0}.back-top{color:#d5e0e9}.back-top:hover{color:#8fc3bd}
+@media(max-width:800px){.certificate-grid{grid-template-columns:repeat(2,1fr)}.container{width:min(100% - 40px,620px)}.hero-grid{grid-template-columns:1fr;gap:25px;padding-top:70px;text-align:center}.hero-copy{order:1}.hero-description{margin:auto}.hero-actions{justify-content:center}.hero-visual{order:0;height:280px}.portrait-ring{width:205px;height:205px}.orbit-one{width:270px;height:270px}.orbit-two{width:315px;height:315px}.floating-note{right:8%;bottom:0}.about-grid{grid-template-columns:1fr;gap:25px}.project-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr 1fr}.contact-wrap{grid-template-columns:1fr;gap:28px}.section{padding:70px 0}}
+@media(max-width:560px){.certificate-grid{grid-template-columns:1fr}.site-header{height:64px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:63px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:18px 24px;flex-direction:column;align-items:flex-start;gap:15px}.nav-links.open{display:flex}.hero-grid{padding-top:50px}.hero h1{font-size:43px}.hero-lead{font-size:14px}.hero-description{font-size:13px}.section-heading h2{font-size:26px}.about-facts{gap:9px}.fact-card{padding:13px;min-height:95px;gap:9px}.project-card{padding:20px}.skills-grid{grid-template-columns:1fr}.skill-card{padding:19px}.contact-wrap h2{font-size:29px}.contact-link strong{font-size:10px;overflow-wrap:anywhere}.footer-inner{flex-wrap:wrap}.footer-inner p{order:3;width:100%;text-align:center}.desktop-break{display:none}}
+
+
+.certificates-section{background:#f3f7fa}
+.certificate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.certificate-card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:11px;box-shadow:0 8px 24px rgba(20,43,73,.045);transition:.25s}
+.certificate-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.certificate-placeholder{min-height:205px;margin:13px;border:1.5px dashed #b8c9d7;border-radius:7px;background:linear-gradient(145deg,#f8fbfd,#edf3f7);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:var(--blue);padding:20px}
+.certificate-placeholder-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:12px;background:#e1ebf1;color:var(--teal);font-size:27px}
+.certificate-placeholder strong{font:700 13px Manrope,sans-serif;color:var(--navy)}
+.certificate-placeholder small{font-size:11px;color:var(--muted)}
+.certificate-image{display:block;width:calc(100% - 26px);height:205px;object-fit:contain;background:#f7f9fb;margin:13px auto 0;border-radius:7px}
+.certificate-info{padding:4px 19px 19px}
+.certificate-index{font-size:9px;letter-spacing:1px;color:var(--teal);font-weight:800}
+.certificate-info h3{font:700 14px Manrope,sans-serif;color:var(--navy);margin:7px 0 4px}
+.certificate-info p{font-size:11px;color:var(--muted);margin:0}
+.certificate-edit-note{margin:22px 0 0;text-align:center;color:var(--muted);font-size:11px}
+
+
+.certificate-manager{max-width:760px;margin:0 auto 42px;padding:25px;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 8px 24px rgba(20,43,73,.045)}
+.certificate-manager-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.certificate-manager-heading strong,.certificate-list-heading h3{font:700 16px Manrope,sans-serif;color:var(--navy);margin:0}.certificate-manager-heading p{font-size:12px;color:var(--muted);margin:5px 0 0}.upload-mark{width:38px;height:38px;border-radius:10px;background:#e7f0f4;color:var(--teal);display:grid;place-items:center;font-size:25px}
+.certificate-form{display:grid;gap:14px}.certificate-form label{display:grid;gap:7px;font-size:11px;font-weight:700;color:var(--navy)}.certificate-form input[type=text]{width:100%;padding:12px 13px;border:1px solid #d7e1e8;border-radius:7px;font:400 12px Manrope,sans-serif;color:var(--navy);outline:none}.certificate-form input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(53,133,133,.1)}.certificate-form-row{display:grid;grid-template-columns:2fr 1fr;gap:13px}.file-picker{padding:13px;border:1.5px dashed #b8c9d7;border-radius:8px;background:#f8fbfd;cursor:pointer}.file-picker input{font:400 11px Manrope,sans-serif;max-width:100%}.file-picker span{font-size:10px;color:var(--muted);font-weight:400}.certificate-submit{justify-self:start;border:0;cursor:pointer;font:700 11px Manrope,sans-serif}.certificate-status{font-size:10px;color:var(--muted);margin:0}.certificate-list-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 16px}.certificate-list-heading span{font-size:11px;color:var(--muted)}.certificate-empty{grid-column:1/-1;text-align:center;padding:35px 20px;border:1px dashed #c5d3dd;border-radius:10px;background:rgba(255,255,255,.65);color:var(--muted)}.certificate-empty>span{font-size:30px;color:var(--teal)}.certificate-empty strong{display:block;font:700 13px Manrope,sans-serif;color:var(--navy);margin:8px 0 4px}.certificate-empty p{font-size:11px;margin:0}.certificate-preview{height:205px;margin:13px;background:#f4f7f9;border-radius:7px;display:grid;place-items:center;overflow:hidden}.certificate-preview img{width:100%;height:100%;object-fit:contain}.certificate-pdf-icon{text-align:center;color:var(--navy)}.certificate-pdf-icon span{display:block;font-size:48px;color:#b44b4b}.certificate-pdf-icon small{font-size:10px;color:var(--muted)}.certificate-card-actions{display:flex;gap:8px;margin-top:12px}.certificate-card-actions a,.certificate-card-actions button{border:1px solid #d7e1e8;background:#fff;color:var(--navy);padding:8px 10px;border-radius:6px;font:700 10px Manrope,sans-serif;text-decoration:none;cursor:pointer}.certificate-card-actions .certificate-delete{color:#a23e3e}.certificate-info h3{overflow-wrap:anywhere}
+@media(max-width:560px){.certificate-manager{padding:18px}.certificate-form-row{grid-template-columns:1fr}.certificate-submit{width:100%}}
+
+  
+.certificate-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.certificate-photo-link{display:block;padding:13px 13px 0;text-decoration:none}
+.certificate-gallery .certificate-image{width:100%;height:auto;aspect-ratio:1.414/1;object-fit:cover;margin:0;border:1px solid #e3eaf0;border-radius:7px;transition:transform .25s,box-shadow .25s}
+.certificate-photo-link:hover .certificate-image{transform:scale(1.015);box-shadow:0 8px 20px rgba(20,43,73,.12)}
+.certificate-view{display:inline-block;margin-top:13px;color:var(--teal);font-size:11px;font-weight:800;text-decoration:none}
+.certificate-view:hover{text-decoration:underline}
+@media(max-width:800px){.certificate-gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.certificate-gallery{grid-template-columns:1fr}}
+
+
+/* EmailJS contact form */
+.email-modal{position:fixed;inset:0;z-index:9999;background:rgba(4,15,32,.72);display:none;align-items:center;justify-content:center;padding:20px}
+.email-modal.is-open{display:flex}
+.email-modal-card{width:min(100%,520px);background:#fff;color:#172b45;border-radius:18px;padding:28px;box-shadow:0 24px 80px rgba(0,0,0,.3);position:relative;max-height:90vh;overflow:auto}
+.email-modal-card h3{font:800 24px Manrope,sans-serif;margin:0 0 8px;color:#172b45}
+.email-modal-card p{margin:0 0 20px;color:#66758a;font-size:14px}
+.email-modal-close{position:absolute;right:17px;top:13px;border:0;background:transparent;font-size:28px;color:#66758a;cursor:pointer}
+.email-form{display:grid;gap:13px}
+.email-form label{font-size:13px;font-weight:700;color:#31445d;display:grid;gap:6px}
+.email-form input,.email-form textarea{width:100%;padding:12px 13px;border:1px solid #d7e0eb;border-radius:9px;font:inherit;color:#172b45;outline:none}
+.email-form input:focus,.email-form textarea:focus{border-color:#4d9aaf;box-shadow:0 0 0 3px rgba(77,154,175,.13)}
+.email-form textarea{min-height:120px;resize:vertical}
+.email-send-btn{border:0;border-radius:9px;background:#1d7890;color:#fff;padding:13px 18px;font-weight:800;cursor:pointer}
+.email-send-btn:disabled{opacity:.6;cursor:wait}
+.email-form-status{font-size:13px;min-height:18px;margin:0!important;color:#1d7890!important}
+.contact-link.email-contact{cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%;background:transparent}
+.contact-link.email-contact:focus-visible{outline:3px solid #8fc3bd;outline-offset:4px}
+
+
+/* Visual refresh: warm, professional palette and clearer portrait framing */
+:root{
+ --navy:#142b49;--navy-deep:#0d2038;--blue:#315f82;--teal:#5e9d9a;
+ --ink:#20334b;--muted:#718096;--line:#d9e3eb;--pale:#eaf1f5;
+ --paper:#fbfcfd;--soft:#f1f5f8;--shadow:0 18px 45px rgba(20,43,73,.09)
+}
+body{background:#fbfcfd}
+.site-header{background:rgba(250,252,253,.92);box-shadow:0 5px 22px rgba(20,43,73,.035)}
+.hero{
+ background:
+ radial-gradient(ellipse at 82% 18%,rgba(94,157,154,.16),transparent 32%),
+ linear-gradient(118deg,#eaf1f6 0%,#f5f7f8 54%,#e6eef3 100%)
+}
+.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(46,98,136,.10);border-radius:50%;right:-170px;top:-210px;box-shadow:0 0 0 34px rgba(46,98,136,.025),0 0 0 70px rgba(46,98,136,.02)}
+.hero-grid{position:relative;z-index:1;min-height:540px}
+.hero-visual{height:430px}
+.portrait-ring{
+ width:min(340px,82vw);height:auto;aspect-ratio:3/4;border-radius:22px;
+ overflow:hidden;border:7px solid rgba(255,255,255,.88);
+ background:#e8eef3;box-shadow:0 24px 60px rgba(20,43,73,.20);
+}
+.portrait-ring img{width:100%;height:100%;object-fit:cover;object-position:center 24%;filter:none}
+.orbit-one{width:365px;height:365px;border-color:rgba(46,98,136,.20)}
+.orbit-two{width:425px;height:425px;border-color:rgba(94,157,154,.20)}
+.floating-note{bottom:18px;right:0}
+.about-section{background:linear-gradient(180deg,#fbfcfd 0%,#f2f6f8 100%)}
+.portfolio-section{background:linear-gradient(135deg,#eaf1f5 0%,#f3f6f8 58%,#e9f0f4 100%)}
+.skills-section{background:linear-gradient(180deg,#f8fafb 0%,#edf3f6 100%)}
+.certificates-section{background:linear-gradient(135deg,#edf3f6 0%,#f7f9fa 55%,#eaf1f5 100%)}
+.section-heading h2{position:relative;display:inline-block}
+.section-heading h2:after{content:"";display:block;width:42px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--teal),var(--blue));margin:12px auto 0}
+.fact-card,.project-card,.skill-card,.certificate-card{box-shadow:0 8px 25px rgba(20,43,73,.045)}
+.fact-card,.skill-card{background:rgba(255,255,255,.88)}
+.project-card{border-color:rgba(196,211,222,.9)}
+.certificate-card{border-color:rgba(196,211,222,.9)}
+.contact-section{background:linear-gradient(120deg,#102641 0%,#173b58 65%,#24566a 100%)}
+.hero h1 span{color:#4f918f}
+@media(max-width:800px){
+ .hero-grid{min-height:unset}
+ .hero-visual{height:320px}
+ .portrait-ring{width:215px;height:auto;aspect-ratio:3/4}
+ .orbit-one{width:275px;height:275px}.orbit-two{width:320px;height:320px}
+ .floating-note{right:7%;bottom:-2px}
+}
+@media(max-width:560px){
+ .hero-visual{height:300px}
+ .portrait-ring{width:190px}
+ .about-section,.skills-section,.certificates-section{background:#f4f7f9}
+}
+
+
+/* Final refinement: transparent portrait + richer alternating section colors */
+.hero{
+  background:
+    radial-gradient(circle at 78% 48%,rgba(77,126,157,.17),transparent 29%),
+    linear-gradient(120deg,#e4edf4 0%,#dce8f0 48%,#edf3f6 100%);
+}
+.hero-visual{isolation:isolate}
+.hero-visual:before{
+  content:"";position:absolute;z-index:-1;width:330px;height:330px;border-radius:50%;
+  background:linear-gradient(145deg,#d3e1eb,#edf3f6 65%,#b9cedd);
+  box-shadow:0 24px 55px rgba(20,43,73,.12), inset 0 0 0 1px rgba(255,255,255,.8);
+}
+.portrait-ring{
+  width:min(390px,88vw);height:100%;aspect-ratio:auto;border:0;border-radius:0;
+  overflow:visible;background:transparent;box-shadow:none;display:flex;
+  align-items:flex-end;justify-content:center;position:relative;
+}
+.portrait-ring img{
+  width:100%;height:100%;object-fit:contain;object-position:center bottom;
+  filter:drop-shadow(0 18px 22px rgba(20,43,73,.16));
+}
+.orbit-one{width:355px;height:355px;border:1px solid rgba(46,98,136,.22)}
+.orbit-two{width:415px;height:415px;border:1px dashed rgba(94,157,154,.30)}
+.about-section{background:linear-gradient(135deg,#f0f5f8 0%,#e7eff4 100%)}
+.portfolio-section{background:linear-gradient(135deg,#dce8ef 0%,#eaf1f5 52%,#d9e6ed 100%)}
+.skills-section{background:linear-gradient(135deg,#edf3f6 0%,#e1ebf0 100%)}
+.certificates-section{background:linear-gradient(135deg,#e5edf2 0%,#f1f5f7 55%,#dce8ef 100%)}
+.fact-card,.skill-card,.project-card,.certificate-card{
+  background:rgba(255,255,255,.94);border-color:rgba(176,196,210,.85);
+  box-shadow:0 10px 28px rgba(20,43,73,.07)
+}
+.fact-card:hover,.skill-card:hover,.project-card:hover{box-shadow:0 16px 34px rgba(20,43,73,.12)}
+.section-heading h2:after{width:54px;height:4px}
+@media(max-width:800px){
+ .hero-visual{height:330px}
+ .hero-visual:before{width:260px;height:260px}
+ .portrait-ring{width:255px;height:100%}
+ .orbit-one{width:275px;height:275px}.orbit-two{width:320px;height:320px}
+}
+@media(max-width:560px){
+ .hero-visual{height:300px}
+ .hero-visual:before{width:225px;height:225px}
+ .portrait-ring{width:220px}
+ .about-section{background:linear-gradient(135deg,#edf3f6,#e3edf2)}
+ .skills-section{background:linear-gradient(135deg,#edf3f6,#e4edf2)}
+ .certificates-section{background:linear-gradient(135deg,#e7eff4,#f2f6f8)}
+}
+
+
+/* Dokumentasi visual pengalaman magang */
+.project-documentation-link{display:block;margin:0 0 9px;overflow:hidden;border-radius:8px;border:1px solid var(--line);background:#e8eef3}
+.project-documentation{display:block;width:100%;height:190px;object-fit:cover;object-position:center;transition:transform .3s ease}
+.project-documentation-link:hover .project-documentation{transform:scale(1.025)}
+.documentation-caption{font-size:10px!important;color:var(--muted)!important;font-style:italic;margin:0 0 15px!important}
+@media(max-width:560px){.project-documentation{height:175px}}
+
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">AFH<span>.</span></a>
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang Saya</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#sertifikat">Sertifikat</a>
+        <a href="#kontak">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Halo, selamat datang di portofolio saya</p>
+          <h1>Ahmad Fajrul<br class="desktop-break"> Haq<span>.</span></h1>
+          <p class="hero-lead">Fresh Graduate S1 Manajemen | Finance, Accounting &amp; Administration.</p>
+          <p class="hero-description">Tertarik pada pengolahan data, analisis keuangan, dan dukungan administrasi yang teliti, sistematis, serta terstruktur.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#kontak">Hubungi Saya <span>↗</span></a>
+            <a class="button button-outline" href="#portofolio">Lihat Portofolio</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-ring"><img src="assets/ahmad-fajrul-portrait.png" alt="Foto profesional Ahmad Fajrul Haq"></div>
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+          <div class="floating-note"><span class="note-dot"></span> Open to opportunities</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="section about-section" id="tentang">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Tentang saya</p>
+          <h2>Mari Mengenal Saya</h2>
+          <p>Latar belakang pendidikan, pengalaman, dan minat profesional.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>Halo, saya Ahmad Fajrul Haq, lulusan S1 Manajemen konsentrasi Keuangan dari Universitas Primagraha. 
+              Saya memiliki ketertarikan untuk mengembangkan karier di bidang Finance, Accounting, dan Administration, 
+              khususnya dalam pengelolaan data, analisis keuangan, serta administrasi perusahaan.</p>
+            <P>Saya memiliki pengalaman magang di PT Racer Robotik Indonesia pada bagian Research &amp; Development (R&amp;D) dan Trainer. Pengalaman tersebut membantu saya mengembangkan 
+              kemampuan komunikasi, kerja sama tim, adaptasi, serta tanggung jawab dalam menyelesaikan tugas.</p>
+            <P>Selama perkuliahan, saya mempelajari analisis laporan dan rasio keuangan, pengolahan 
+              data, serta analisis regresi data panel menggunakan EViews 13 melalui proyek penelitian skripsi. Saya juga mengembangkan kemampuan Microsoft Excel untuk mendukung pengolahan data dan pekerjaan administrasi.</P>
+            <p>Saya merupakan pribadi yang teliti, disiplin, memiliki semangat belajar yang tinggi, dan terbuka terhadap pengalaman serta tantangan baru. Saya siap mengembangkan kompetensi sekaligus memberikan kontribusi melalui kemampuan analitis, kemampuan administratif, dan komitmen untuk menyelesaikan pekerjaan secara profesional.</p>
+            <!-- <p>Saya memiliki semangat belajar, mampu bekerja sama, serta berupaya menjaga ketelitian dan tanggung jawab dalam menyelesaikan pekerjaan.</p> -->
+          </div>
+          <div class="about-facts">
+            <article class="fact-card"><span class="fact-icon">01</span><div><h3>Pendidikan</h3><p>S1 Manajemen — Keuangan</p></div></article>
+            <article class="fact-card"><span class="fact-icon">02</span><div><h3>Universitas</h3><p>Universitas Primagraha</p></div></article>
+            <article class="fact-card"><span class="fact-icon">03</span><div><h3>Periode</h3><p>2022–2026</p></div></article>
+            <article class="fact-card"><span class="fact-icon">04</span><div><h3>Pengalaman</h3><p>Magang R&amp;D dan Trainer</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio-section" id="portofolio">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Portofolio</p>
+          <h2>Pengalaman &amp; Proyek</h2>
+          <p>Pengalaman magang dan proyek akademik yang relevan dengan bidang profesional yang saya minati.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-top"><span class="project-number">01</span><span class="project-type">Pengalaman Magang</span></div>
+            <a class="project-documentation-link" href="assets/experience/Dokumentasi Pengalaman Mgang.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat dokumentasi kegiatan pelatihan">
+              <img class="project-documentation" src="assets/experience/Dokumentasi Pengalaman Mgang.jpg" alt="Dokumentasi kegiatan pelatihan dan pendampingan peserta di ruang pelatihan dengan laptop dan layar presentasi" loading="lazy">
+            </a>
+            <p class="documentation-caption">Dokumentasi kegiatan pelatihan dan pendampingan</p>
+            <p class="project-date">JANUARI – JULI 2024</p>
+            <h3>PT Racer Robotik Indonesia</h3>
+            <p>Research &amp; Development (R&amp;D) dan Trainer. Mendapatkan pengalaman dalam kegiatan pengembangan serta penyampaian materi/pelatihan.</p>
+            <div class="tag-list"><span>Research</span><span>Training</span><span>Teamwork</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">02</span><span class="project-type">Proyek Akademik</span></div>
+            <a class="project-documentation-link" href="assets/experience/Dokumentasi Analisis Keuangan.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat dokumentasi kegiatan pelatihan">
+              <img class="project-documentation" src="assets/experience/Dokumentasi Analisis Keuangan.jpg" alt="Dokumentasi kegiatan pelatihan dan pendampingan peserta di ruang pelatihan dengan laptop dan layar presentasi" loading="lazy">
+            </a>
+            <p class="project-date">2025–2026</p>
+            <h3>Analisis Keuangan Perusahaan Otomotif</h3>
+            <p>Penelitian skripsi mengenai pengaruh profitabilitas, likuiditas, dan struktur modal terhadap harga saham perusahaan manufaktur subsektor otomotif dan komponen di BEI periode 2021–2025.</p>
+            <div class="tag-list"><span>Financial Ratio</span><span>Panel Data</span><span>EViews 13</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates-section" id="sertifikat">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Sertifikat &amp; Pelatihan</p>
+          <h2>Pengembangan Kompetensi</h2>
+          <p>Dokumentasi sertifikat pelatihan profesional dan pengalaman praktik kerja industri.</p>
+        </div>
+        <div class="certificate-grid certificate-gallery">
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/myskill-accounting-finance-tax.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Accounting, Finance and Tax">
+              <img class="certificate-image" src="assets/certificates/myskill-accounting-finance-tax.jpg" alt="Sertifikat MySkill Accounting, Finance and Tax" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 01 · FINANCE &amp; ACCOUNTING</span><h3>Accounting, Finance and Tax</h3><p>MySkill · 1 Desember 2026 · 145 pembelajaran</p><a class="certificate-view" href="assets/certificates/myskill-accounting-finance-tax.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/myskill-microsoft-office.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Microsoft Excel, Word and PowerPoint">
+              <img class="certificate-image" src="assets/certificates/myskill-microsoft-office.jpg" alt="Sertifikat MySkill Microsoft Excel, Word and PowerPoint" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 02 · MICROSOFT OFFICE</span><h3>Microsoft Excel, Word and PowerPoint</h3><p>MySkill · 1 Desember 2026 · 59 pembelajaran</p><a class="certificate-view" href="assets/certificates/myskill-microsoft-office.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/racer-magang-1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Praktik Kerja Industri">
+              <img class="certificate-image" src="assets/certificates/racer-magang-1.jpg" alt="Sertifikat Praktik Kerja Industri PT Racer Robot Indonesia" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 03 · PENGALAMAN MAGANG</span><h3>Praktik Kerja Industri</h3><p>PT Racer Robot Indonesia · Januari–Juli 2024 · Hasil Sangat Baik (A)</p><a class="certificate-view" href="assets/certificates/racer-magang-1.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/racer-magang-2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat lembar penilaian magang">
+              <img class="certificate-image" src="assets/certificates/racer-magang-2.jpg" alt="Lembar penilaian magang PT Racer Robot Indonesia" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">DOKUMEN PENDUKUNG · PENILAIAN</span><h3>Lembar Penilaian Magang</h3><p>PT Racer Robot Indonesia · 29 Juli 2024 · Nilai rata-rata 88 (A)</p><a class="certificate-view" href="assets/certificates/racer-magang-2.jpg" target="_blank" rel="noopener noreferrer">Lihat Dokumen ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/Sertifikat IYRC.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Praktik Kerja Industri">
+              <img class="certificate-image" src="assets/certificates/Sertifikat IYRC.jpg" alt="Sertifikat IYRC PT Racer Robot Indonesia" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 04 · PENGALAMAN MAGANG</span><h3>Indonesia Youth Robot Competition</h3><p>PT Racer Robot Indonesia · Januari–Juli 2024 </p><a class="certificate-view" href="assets/certificates/Sertifikat IYRC.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/Sertifikat MikerFire.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Praktik Kerja Industri">
+              <img class="certificate-image" src="assets/certificates/Sertifikat MikerFire.jpg" alt="Sertifikat Pelatihan MikerFire PT Racer Robot Indonesia" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 05 · PENGALAMAN MAGANG</span><h3>Pelatihan MikerFire</h3><p>PT Racer Robot Indonesia · Januari–Juli 2024 </p><a class="certificate-view" href="assets/certificates/Sertifikat MikerFire.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/Sertifikat pemateri seminar 2024.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Praktik Kerja Industri">
+              <img class="certificate-image" src="assets/certificates/Sertifikat pemateri seminar 2024.jpeg" alt="Sertifikat Seminar MBKM PT Racer Robot Indonesia" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 06 · PENGALAMAN MAGANG</span><h3>Pemateri Seminar MBKM</h3><p>PT Racer Robot Indonesia · Januari–Juli 2024 </p><a class="certificate-view" href="assets/certificates/Sertifikat pemateri seminar 2024.jpeg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+          <article class="certificate-card">
+            <a class="certificate-photo-link" href="assets/certificates/Sertifikat ECM Fajrul.jpg" target="_blank" rel="noopener noreferrer" aria-label="Lihat sertifikat Praktik Kerja Industri">
+              <img class="certificate-image" src="assets/certificates/Sertifikat ECM Fajrul.jpg" alt="Sertifikat ECM Talk Pasar Modal" loading="lazy">
+            </a>
+            <div class="certificate-info"><span class="certificate-index">SERTIFIKAT 07 · PASAR MODAL</span><h3>Economic Capital Matket Talk</h3><p>KSPM Universitas Sultan Ageng Tirtayasa · 26 September 2026 </p><a class="certificate-view" href="assets/certificates/Sertifikat ECM Fajrul.jpg" target="_blank" rel="noopener noreferrer">Lihat Sertifikat ↗</a></div>
+          </article>
+        </div>
+        <!-- <p class="certificate-edit-note">Untuk memperbarui galeri, ganti file gambar pada folder <strong>assets/certificates</strong> dan sesuaikan judul, penyelenggara, serta tanggal pada bagian Sertifikat di file <strong>index.html</strong>.</p> -->
+      </div>
+    </section>
+
+    <section class="section skills-section" id="keahlian">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Keahlian</p>
+          <h2>Kompetensi Profesional</h2>
+          <p>Area yang terus saya pelajari dan kembangkan.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-symbol">▦</div><h3>Finance</h3><p>Analisis rasio keuangan, pemahaman laporan keuangan, dan dasar analisis investasi.</p></article>
+          <article class="skill-card"><div class="skill-symbol">▤</div><h3>Accounting</h3><p>Pemahaman dasar akuntansi, pencatatan, dan pengolahan informasi keuangan.</p></article>
+          <article class="skill-card"><div class="skill-symbol">⌘</div><h3>Microsoft Excel</h3><p>Formula, fungsi logika, lookup, pengolahan data, dan PivotTable.</p></article>
+          <article class="skill-card"><div class="skill-symbol">⌁</div><h3>Data Analysis</h3><p>Pengolahan data dan analisis regresi data panel menggunakan EViews 13.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <div class="container contact-wrap">
+        <div><p class="eyebrow eyebrow-light">Mari terhubung</p><h2>Siap untuk kesempatan<br>dan kolaborasi baru.</h2><p class="contact-intro">Silakan hubungi saya melalui email atau kunjungi profil LinkedIn.</p></div>
+        <div class="contact-links">
+          <button class="contact-link email-contact" id="openEmailForm" type="button" aria-label="Kirim pesan ke ahmadfajrulalhaq@gmail.com"><span class="contact-icon">✉</span><span><small>Email</small><strong>ahmadfajrulalhaq@gmail.com</strong></span><b>↗</b></button>
+          <a class="contact-link" href="https://www.linkedin.com/in/ahmad-fajrul-haq-840248334" target="_blank" rel="noopener noreferrer"><span class="contact-icon">in</span><span><small>LinkedIn</small><strong>Ahmad Fajrul Haq</strong></span><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="email-modal" id="emailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="emailModalTitle">
+    <div class="email-modal-card">
+      <button class="email-modal-close" id="closeEmailForm" type="button" aria-label="Tutup">&times;</button>
+      <h3 id="emailModalTitle">Kirim Pesan</h3>
+      <p>Pesan kamu akan dikirim langsung ke <strong>ahmadfajrulalhaq@gmail.com</strong>.</p>
+      <form class="email-form" id="emailjsForm">
+        <label>Nama<input type="text" name="from_name" placeholder="Nama lengkap" autocomplete="name" required></label>
+        <label>Email kamu<input type="email" name="from_email" placeholder="nama@email.com" autocomplete="email" required></label>
+        <label>Subjek<input type="text" name="subject" placeholder="Subjek pesan" required></label>
+        <label>Pesan<textarea name="message" placeholder="Tulis pesan kamu di sini..." required></textarea></label>
+        <input type="hidden" name="to_email" value="ahmadfajrulalhaq@gmail.com">
+        <button class="email-send-btn" id="emailSendBtn" type="submit">Kirim Pesan</button>
+        <p class="email-form-status" id="emailFormStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#beranda">AFH<span>.</span></a><p>© <span id="year"></span> Ahmad Fajrul Haq. Dibuat dengan penuh perhatian.</p><a href="#beranda" class="back-top">Kembali ke atas ↑</a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+const toggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+toggle.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+
+
+// EMAILJS CONFIGURATION: isi tiga nilai ini dari dashboard EmailJS kamu.
+// Public Key aman digunakan di frontend. Jangan pernah menaruh Private Key di sini.
+const EMAILJS_SERVICE_ID = 'service_02uy6iw';
+const EMAILJS_TEMPLATE_ID = 'template_wpso5gh';
+const EMAILJS_PUBLIC_KEY = 'D16KOuF84ZMZlQfuB';
+
+const emailModal = document.getElementById('emailModal');
+const emailForm = document.getElementById('emailjsForm');
+const emailStatus = document.getElementById('emailFormStatus');
+const emailSendBtn = document.getElementById('emailSendBtn');
+
+function openEmailModal(){
+  emailModal.classList.add('is-open');
+  emailModal.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+}
+function closeEmailModal(){
+  emailModal.classList.remove('is-open');
+  emailModal.setAttribute('aria-hidden','true');
+  document.body.style.overflow='';
+}
+document.getElementById('openEmailForm').addEventListener('click',openEmailModal);
+document.getElementById('closeEmailForm').addEventListener('click',closeEmailModal);
+emailModal.addEventListener('click',(event)=>{if(event.target===emailModal) closeEmailModal();});
+document.addEventListener('keydown',(event)=>{if(event.key==='Escape' && emailModal.classList.contains('is-open')) closeEmailModal();});
+
+if (window.emailjs && EMAILJS_PUBLIC_KEY !== 'GANTI_DENGAN_PUBLIC_KEY') {
+  emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+}
+emailForm.addEventListener('submit', async (event)=>{
+  event.preventDefault();
+  if (!window.emailjs || EMAILJS_SERVICE_ID.startsWith('GANTI_') || EMAILJS_TEMPLATE_ID.startsWith('GANTI_') || EMAILJS_PUBLIC_KEY.startsWith('GANTI_')) {
+    emailStatus.textContent='EmailJS belum dikonfigurasi. Isi Service ID, Template ID, dan Public Key pada index.html.';
+    return;
+  }
+  emailSendBtn.disabled=true;
+  emailSendBtn.textContent='Mengirim...';
+  emailStatus.textContent='';
+  try {
+    await emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, emailForm);
+    emailStatus.textContent='Pesan berhasil dikirim. Terima kasih telah menghubungi saya!';
+    emailForm.reset();
+  } catch(error) {
+    console.error('EmailJS error:',error);
+    emailStatus.textContent='Pesan belum berhasil dikirim. Periksa konfigurasi EmailJS dan coba lagi.';
+  } finally {
+    emailSendBtn.disabled=false;
+    emailSendBtn.textContent='Kirim Pesan';
+  }
+});
+
+  </script>
+</body>
+</html>
